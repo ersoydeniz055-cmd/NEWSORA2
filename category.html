@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NEWSORA kategori haberleri">
+    <title>Kategoriler | NEWSORA</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-container">
+
+            <a href="index.html" class="logo">
+                NEWS<span>ORA</span><i>.</i>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Ana Sayfa</a>
+                <a href="index.html#latest">Son Haberler</a>
+                <a href="index.html#categories" class="active">Kategoriler</a>
+                <a href="index.html#popular">Popüler</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="icon-btn" id="themeToggle">☀</button>
+                <button class="menu-btn" id="menuToggle">☰</button>
+            </div>
+
+        </div>
+    </header>
+
+    <section class="category-hero">
+        <div class="category-cover" id="categoryCover"></div>
+
+        <div class="container category-hero-content">
+            <a href="index.html" class="back-link">← Ana sayfaya dön</a>
+
+            <span class="eyebrow">NEWSORA / KATEGORİLER</span>
+
+            <h1 id="categoryTitle">Haberler</h1>
+
+            <p id="categoryDescription">
+                En güncel gelişmeler NEWSORA'da.
+            </p>
+
+            <span class="category-total" id="categoryTotal"></span>
+        </div>
+    </section>
+
+    <main class="container category-main">
+
+        <div class="section-heading category-heading">
+            <div>
+                <span class="eyebrow">GÜNCEL GELİŞMELER</span>
+                <h2>Kategorideki Haberler<span class="red-dot">.</span></h2>
+            </div>
+
+            <div class="search-box">
+                <span>⌕</span>
+                <input type="search" id="categorySearch"
+                       placeholder="Bu kategoride ara...">
+            </div>
+        </div>
+
+        <div class="category-grid" id="categoryNews"></div>
+
+        <div class="empty-state hidden" id="categoryEmpty">
+            <span>⌕</span>
+            <h3>Haber bulunamadı</h3>
+            <p>Başka bir kelimeyle aramayı dene.</p>
+        </div>
+
+        <div class="pagination" id="pagination"></div>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div>
+                <a href="index.html" class="logo">
+                    NEWS<span>ORA</span><i>.</i>
+                </a>
+                <p>Dünyadan haberin olsun.</p>
+            </div>
+
+            <div class="footer-right">
+                <span>© 2026 NEWSORA</span>
+                <span>Bağımsız dijital haber platformu.</span>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal" id="articleModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">✕</button>
+            <img src="" id="modalImage" alt="">
+            <div class="modal-body">
+                <span class="eyebrow" id="modalCategory"></span>
+                <h2 id="modalTitle"></h2>
+                <p id="modalDescription"></p>
+                <span class="modal-date" id="modalDate"></span>
+            </div>
+        </div>
+    </div>
+
+    <script src="news-api.js"></script>
+    <script src="category.js"></script>
+</body>
+</html>

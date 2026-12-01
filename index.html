@@ -1,0 +1,227 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NEWSORA - Dünyadan, Türkiye'den ve teknolojiden en güncel haberler.">
+    <title>NEWSORA | Dünyadan Haberin Olsun</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="container nav-container">
+
+            <a href="#" class="logo">
+                NEWS<span>ORA</span><i>.</i>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#" class="active">Ana Sayfa</a>
+                <a href="#latest">Son Haberler</a>
+                <a href="#categories">Kategoriler</a>
+                <a href="#popular">Popüler</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="icon-btn" id="themeToggle" aria-label="Temayı değiştir">
+                    ☀
+                </button>
+
+                <button class="icon-btn saved-btn" id="savedToggle" aria-label="Kaydedilen haberler">
+                    ♡
+                    <span id="savedCount">0</span>
+                </button>
+
+                <button class="menu-btn" id="menuToggle" aria-label="Menüyü aç">
+                    ☰
+                </button>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- BREAKING NEWS -->
+    <section class="breaking">
+        <div class="container breaking-inner">
+            <span class="breaking-label">
+                <span class="live-dot"></span>
+                SON DAKİKA
+            </span>
+
+            <div class="breaking-text">
+                <span>NEWSORA ile gündemden anında haberdar ol.</span>
+            </div>
+
+            <span class="breaking-date" id="currentDate"></span>
+        </div>
+    </section>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero container">
+
+            <div class="hero-content">
+                <span class="section-tag">
+                    <span class="live-dot"></span>
+                    GÜNÜN MANŞETİ
+                </span>
+
+                <h1>Gelecek, <span>bugün</span> şekilleniyor.</h1>
+
+                <p>
+                    Dünyada yaşanan gelişmeleri, teknolojik yenilikleri
+                    ve gündemin öne çıkan başlıklarını NEWSORA ile keşfet.
+                </p>
+
+                <a href="#latest" class="primary-btn">
+                    Haberleri keşfet <span>→</span>
+                </a>
+
+                <div class="hero-meta">
+                    <span>● Güncel içerikler</span>
+                    <span>● Her kategoriden haber</span>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <img
+                    src="https://images.unsplash.com/photo-1495020689067-958852a7765e?w=1200"
+                    alt="Gazete ve haber dünyası"
+                >
+
+                <div class="hero-image-overlay"></div>
+
+                <div class="hero-image-caption">
+                    <span>NEWSORA EDITORIAL</span>
+                    <h3>Bilgiye ulaşmanın yeni yolu.</h3>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- CATEGORY -->
+        <section class="container category-section" id="categories">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">KEŞFET</span>
+                    <h2>Kategoriler</h2>
+                </div>
+            </div>
+
+            <div class="category-list" id="categoryList">
+                <a class="category-btn" href="category.html?category=all">Tümü</a>
+                <a class="category-btn" href="category.html?category=gundem">Gündem</a>
+                <a class="category-btn" href="category.html?category=teknoloji">Teknoloji</a>
+                <a class="category-btn" href="category.html?category=spor">Spor</a>
+                <a class="category-btn" href="category.html?category=dunya">Dünya</a>
+                <a class="category-btn" href="category.html?category=bilim">Bilim</a>
+                <a class="category-btn" href="category.html?category=ekonomi">Ekonomi</a>
+            </div>
+        </section>
+
+        <!-- LATEST NEWS -->
+        <section class="container news-section" id="latest">
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">GÜNCEL GELİŞMELER</span>
+                    <h2>Son Haberler<span class="red-dot">.</span></h2>
+                </div>
+
+                <div class="search-box">
+                    <span>⌕</span>
+                    <input type="search" id="searchInput" placeholder="Haberlerde ara...">
+                </div>
+            </div>
+
+            <div class="news-grid" id="newsGrid">
+                <!-- Haber kartları JavaScript ile oluşturulacak -->
+            </div>
+
+            <div class="empty-state hidden" id="emptyState">
+                <span>⌕</span>
+                <h3>Haber bulunamadı</h3>
+                <p>Arama kelimeni veya kategorini değiştirmeyi dene.</p>
+            </div>
+
+        </section>
+
+        <!-- POPULAR -->
+        <section class="popular-section" id="popular">
+            <div class="container popular-container">
+
+                <div class="popular-intro">
+                    <span class="eyebrow">OKUYUCULARIN TERCİHİ</span>
+                    <h2>Öne çıkan<br>gelişmeler<span class="red-dot">.</span></h2>
+                    <p>Gündemin dikkat çeken başlıklarını kaçırma.</p>
+                </div>
+
+                <div class="popular-list" id="popularList">
+                    <!-- Popüler haberler JavaScript ile gelecek -->
+                </div>
+
+            </div>
+        </section>
+
+        <!-- NEWSLETTER -->
+        <section class="container newsletter">
+            <div>
+                <span class="eyebrow">NEWSORA BÜLTEN</span>
+                <h2>Gündemden uzak kalma.</h2>
+                <p>Haber dünyasındaki gelişmeleri takip et.</p>
+            </div>
+
+            <form id="newsletterForm" class="newsletter-form">
+                <input type="email" id="emailInput" placeholder="E-posta adresin..." required>
+                <button type="submit">Katıl →</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <div>
+                <a href="#" class="logo">NEWS<span>ORA</span><i>.</i></a>
+                <p>Dünyadan haberin olsun.</p>
+            </div>
+
+            <div class="footer-right">
+                <span>© 2026 NEWSORA</span>
+                <span>Bağımsız dijital haber platformu.</span>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- ARTICLE MODAL -->
+    <div class="modal" id="articleModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">✕</button>
+            <img src="" id="modalImage" alt="">
+            <div class="modal-body">
+                <span class="eyebrow" id="modalCategory"></span>
+                <h2 id="modalTitle"></h2>
+                <p id="modalDescription"></p>
+                <span class="modal-date" id="modalDate"></span>
+            </div>
+        </div>
+    </div>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="news-api.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
