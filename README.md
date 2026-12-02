@@ -1,5 +1,6 @@
 # NEWSORA2
 Modern ve dinamik haber sitesi 
+https://ersoydeniz055-cmd.github.io/NEWSORA2/
 📰 NEWSORA – Haber Platformu Projesi
 
 🎤 1. Projenin Amacı
